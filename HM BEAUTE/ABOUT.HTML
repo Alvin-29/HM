@@ -1,0 +1,229 @@
+<!-- 
+    ========================================
+    HM BEAUTE - ABOUT US PAGE
+    ========================================
+    Project: Beauty Product E-commerce Website
+    Page: About Us with team/brand showcase
+    Description: Dedicated page featuring 4 images in a grid layout
+    Last Updated: February 2026
+    ======================================== 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding for proper text rendering -->
+    <meta charset="UTF-8">
+    
+    <!-- Viewport settings for responsive design on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page title displayed in browser tab -->
+    <title>About Us - HM BEAUTE</title>
+    
+    <!-- Link to custom CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Link to Font Awesome icon library for icons used throughout the site -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER / NAVBAR SECTION -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <div class="logo">
+                <div class="logo-text">HM<br><span>BEAUTE</span></div>
+                <div class="logo-dot"></div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <!-- Shop Dropdown -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">SHOP <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <h4>Product Categories</h4>
+                            <a href="skincare.html">Skincare</a>
+                            <a href="index.html#makeup">Makeup</a>
+                            <a href="index.html#bodycare">Body Care</a>
+                            <a href="fragrances.html">Fragrance</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services Dropdown -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">SERVICES <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <h4>Our Services</h4>
+                            <p><strong>Free Shipping:</strong> On orders over $50</p>
+                            <p><strong>Returns:</strong> 30-day money back guarantee</p>
+                            <p><strong>Consultations:</strong> Book a beauty session</p>
+                            <p><strong>Samples:</strong> Request product samples</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Dropdown -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">ABOUT <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <h4>About HM BEAUTE</h4>
+                            <p><a href="ABOUT.HTML"><strong>About Our Brand</strong></a></p>
+                            <p><strong>Beauty that listens.</strong> We believe in creating products for all skin tones.</p>
+                            <p><i class="fas fa-envelope"></i> <a href="mailto:hmbeaute@gmail.com">hmbeaute@gmail.com</a></p>
+                            <p><i class="fas fa-phone"></i> <a href="tel:+250789676790">+250 789 676790</a></p>
+                            <div class="social-links">
+                                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">SEARCH <i class="fas fa-search"></i></button>
+                    <div class="dropdown-menu dropdown-search">
+                        <div class="dropdown-content">
+                            <input 
+                                type="text" 
+                                id="searchInput" 
+                                class="search-input" 
+                                placeholder="Search products..."
+                                autocomplete="off"
+                            >
+                            <div id="searchResults" class="search-results"></div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Right Side Icons -->
+            <div class="navbar-right">
+                <!-- Account -->
+                <a href="#" class="nav-icon" title="Account">
+                    <i class="fas fa-user"></i>
+                </a>
+                
+                <!-- Cart with Counter -->
+                <a href="#" class="nav-icon cart-icon" title="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================
+         ABOUT US SECTION
+         White background with 4-image grid layout
+         ============================================ -->
+    <section class="about-section">
+        <!-- Section Heading -->
+        <div class="about-header">
+            <h1>About Us</h1>
+            <p>Meet the faces behind HM BEAUTE</p>
+        </div>
+
+        <!-- 4-Image Grid -->
+        <div class="about-images-grid">
+            <!-- Image 1 -->
+            <div class="about-image-card">
+                <img src="alvin.JPG" alt="Team member 1 - HM BEAUTE">
+                <h3>Alvin Isaac- Founder & CEO
+                      
+                </h3>
+            </div>
+
+            <!-- Image 2 -->
+            <div class="about-image-card">
+                <img src="happuch.jpg" alt="Team member 2 - HM BEAUTE">
+                <h3>Keren Happuch - Co-Founder & COO</h3>
+            </div>
+
+            <!-- Image 3 -->
+            <div class="about-image-card">
+                <img src="micale.jpg" alt="Team member 3 - HM BEAUTE">
+                <h3>Daisy Micale - Head of Marketing</h3>
+            </div>
+
+            <!-- Image 4 -->
+            <div class="about-image-card">
+                <img src="BRIAN.jpg" alt="Team member 4 - HM BEAUTE">
+                <h3>Mugisha Brian - Head of Operations</h3>
+            </div>
+        </div>
+
+        <!-- About Description -->
+        <div class="about-description">
+            <h2>Beauty That Listens</h2>
+            <p>At HM BEAUTE, we're committed to creating inclusive beauty products that work for everyone. Our diverse team is dedicated to developing innovative skincare, makeup, and beauty solutions that celebrate all skin tones and types.</p>
+            <p>We believe that beauty is personal, powerful, and for everyone. That's why we've built our brand on quality, inclusivity, and customer care.</p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER SECTION
+         Company links, customer support, and copyright information
+         ============================================ -->
+    <footer class="footer">
+        <!-- Main Footer Content Grid -->
+        <div class="footer-content">
+            <!-- Shop Section -->
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="index.html">All Products</a></li>
+                    <li><a href="index.html">New Arrivals</a></li>
+                    <li><a href="index.html">Best Sellers</a></li>
+                </ul>
+            </div>
+            
+            <!-- Customer Care Section -->
+            <div class="footer-section">
+                <h4>Customer Care</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <!-- About Section -->
+            <div class="footer-section">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="ABOUT.HTML">Our Story</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+        
+    </footer>
+
+    <!-- ============================================
+         JAVASCRIPT
+         Link to external JavaScript file for functionality
+         ============================================ -->
+    <script src="script.js"></script>
+     <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Info</h4>
+                <ul>
+                    <li><a href="#"><p><i class="fas fa-envelope"></i> <a href="mailto:hmbeaute@gmail.com">hmbeaute@gmail.com</a></p>
+                            <p><i class="fas fa-phone"></i> <a href="tel:+250789676790">+250 789 676790</a></p></a></li>
+                </ul>
+            </div>
+             <!-- Copyright and Company Info -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 HM BEAUTE. All rights reserved. Beauty that listens.</p>
+        </div>
+</body>
+</html>

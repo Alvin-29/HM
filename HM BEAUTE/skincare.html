@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HM BEAUTE - Skincare</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Skincare gallery with product cards and frames */
+        .skincare-gallery { max-width: 1100px; margin: 2rem auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+        .image-frame { border: 2px dashed #ccc; border-radius: 8px; padding: 1rem; min-height: 250px; display:flex; align-items:center; justify-content:center; background:#f9f9f9; color:#666; font-weight:600; text-align:center; }
+
+        /* Product image sizing so images fill the box neatly */
+        .product-card { border-radius: 8px; background: #fff; padding: 0.5rem; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+        .product-image { width: 100%; height: 260px; display: block; overflow: hidden; border-radius: 6px; }
+        .product-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+        .page-header { text-align:center; margin-top:2rem; }
+    </style>
+</head>
+<body>
+    <!-- HEADER / NAVBAR SECTION -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <div class="logo">
+                <div class="logo-text">HM<br><span>BEAUTE</span></div>
+                <div class="logo-dot"></div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <!-- Shop Dropdown -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">SHOP <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <h4>Product Categories</h4>
+                            <a href="skincare.html">Skincare</a>
+                            <a href="#makeup">Makeup</a>
+                            <a href="#bodycare">Body Care</a>
+                            <a href="fragrances.html">Fragrance</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services Dropdown -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">SERVICES <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <h4>Our Services</h4>
+                            <p><strong>Free Shipping:</strong> On orders over $50</p>
+                            <p><strong>Returns:</strong> 30-day money back guarantee</p>
+                            <p><strong>Consultations:</strong> Book a beauty session</p>
+                            <p><strong>Samples:</strong> Request product samples</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Dropdown -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">ABOUT <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <h4>About HM BEAUTE</h4>
+                            <p><a href="ABOUT.HTML"><strong>About Our Brand</strong></a></p>
+                            <p><strong>Beauty that listens.</strong> We believe in creating products for all skin tones.</p>
+                            <p><i class="fas fa-envelope"></i> <a href="mailto:hello@hmbeaute.com">hello@hmbeaute.com</a></p>
+                            <p><i class="fas fa-phone"></i> <a href="tel:+1234567890">+1 (234) 567-8900</a></p>
+                            <div class="social-links">
+                                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">SEARCH <i class="fas fa-search"></i></button>
+                    <div class="dropdown-menu dropdown-search">
+                        <div class="dropdown-content">
+                            <input 
+                                type="text" 
+                                id="searchInput" 
+                                class="search-input" 
+                                placeholder="Search products..."
+                                autocomplete="off"
+                            >
+                            <div id="searchResults" class="search-results"></div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Right Side Icons -->
+            <div class="navbar-right">
+                <!-- Account -->
+                <a href="#" class="nav-icon" title="Account">
+                    <i class="fas fa-user"></i>
+                </a>
+                
+                <!-- Cart with Counter -->
+                <a href="#" class="nav-icon cart-icon" title="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Skincare</h1>
+        </section>
+
+        <section class="skincare-gallery">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="hydrating serum.png" alt="Hydrating Serum">
+                </div>
+                <h3>Hydrating Serum</h3>
+                <p class="price">$45.00</p>
+                <button class="add-to-cart-btn" data-product="serum">Add to Cart</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="luminous moisturizer.png" alt="Luminous Moisturizer">
+                </div>
+                <h3>Luminous Moisturizer</h3>
+                <p class="price">$52.00</p>
+                <button class="add-to-cart-btn" data-product="moisturizer">Add to Cart</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="SUNSCREEN.png" alt="SPF Sunscreen">
+                </div>
+                <h3>SPF Sunscreen</h3>
+                <p class="price">$40.00</p>
+                <button class="add-to-cart-btn" data-product="sunscreen">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="FACEMASK.png" alt="Face Masks">
+                </div>
+                <h3>Face Masks</h3>
+                <p class="price">$30.00</p>
+                <button class="add-to-cart-btn" data-product="facemask">Add to Cart</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 HM BEAUTE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

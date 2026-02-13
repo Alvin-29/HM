@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HM BEAUTE - Essential Care</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER / NAVBAR SECTION -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <div class="logo">
+                <div class="logo-text">HM<br><span>BEAUTE</span></div>
+                <div class="logo-dot"></div>
+                <div class="color-sky-blue"></div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <!-- Shop Dropdown -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">SHOP <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <h4>Product Categories</h4>
+                            <a href="skincare.html">Skincare</a>
+                            <a href="fragrances.html">Fragrance</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services Dropdown -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">SERVICES <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <h4>Our Services</h4>
+                            <p><strong>Free Shipping:</strong> On orders over $50</p>
+                            <p><strong>Returns:</strong> 30-day money back guarantee</p>
+                            <p><strong>Consultations:</strong> Book a beauty session</p>
+                            <p><strong>Samples:</strong> Request product samples</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Dropdown -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">ABOUT <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <h4>About HM BEAUTE</h4>
+                            <p><a href="ABOUT.HTML"><strong>About Our Brand</strong></a></p>
+                            <p><strong>Beauty that listens.</strong> We believe in creating products for all skin tones.</p>
+                            <p><i class="fas fa-envelope"></i> <a href="mailto:hmbeaute@gmail.com">hmbeaute@gmail.com</a></p>
+                            <p><i class="fas fa-phone"></i> <a href="tel:+250789676790">+250789676790</a></p>
+                            <div class="social-links">
+                                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search -->
+                <div class="nav-item dropdown">
+                    <button class="nav-link">SEARCH <i class="fas fa-search"></i></button>
+                    <div class="dropdown-menu dropdown-search">
+                        <div class="dropdown-content">
+                            <input 
+                                type="text" 
+                                id="searchInput" 
+                                class="search-input" 
+                                placeholder="Search products..."
+                                autocomplete="off"
+                            >
+                            <div id="searchResults" class="search-results"></div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Right Side Icons -->
+            <div class="navbar-right">
+                <!-- Account -->
+                <a href="#" class="nav-icon" title="Account">
+                    <i class="fas fa-user"></i>
+                </a>
+                
+                <!-- Cart with Counter -->
+                <a href="#" class="nav-icon cart-icon" title="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <!-- Background Image -->
+        <div class="hero-image">
+            <img src="background.jpg" alt="Three diverse models showcasing beauty products">
+
+            
+        </div>
+        
+        <!-- Hero Overlay Content -->
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1 class="hero-title">HM<br>BEAUTE</h1>
+                <h1 class="hero-subtitle">ESSENTIAL<br>CARE</h1>
+                <p class="hero-subtitle">BEAUTY THAT LISTENS</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED SECTION (Optional) -->
+    <section class="featured">
+        <h2>Our Best Sellers</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="hydrating serum.png" alt="Hydrating Serum">
+                </div>
+                <h3>Hydrating Serum</h3>
+                <p class="price">$45.00</p>
+                <button class="add-to-cart-btn" data-product="serum">Add to Cart</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="luminous moisturizer.png" alt="Luminous Moisturizer">
+                </div>
+                <h3>Luminous Moisturizer</h3>
+                <p class="price">$52.00</p>
+                <button class="add-to-cart-btn" data-product="moisturizer">Add to Cart</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="eye pallete.png" alt="eye shadow pallete">
+                </div>
+                <h3>Eye Shadow Pallete </h3>
+                <p class="price">$38.00</p>
+                <button class="add-to-cart-btn" data-product="oil">Add to Cart</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                <img src="H&M blush compacts on pink background.png" alt="makeup blush">
+                </div>
+                <h3>Makeup Blush</h3>
+                <p class="price">$40.00</p>
+                <button class="add-to-cart-btn" data-product="Blush">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (Optional) -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Care</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+        </footer>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Info</h4>
+                <ul>
+                    <li><a href="#"><p><i class="fas fa-envelope"></i> <a href="mailto:hmbeaute@gmail.com">hmbeaute@gmail.com</a></p>
+                            <p><i class="fas fa-phone"></i> <a href="tel:+250789676790">+250 789 676790</a></p></a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+            <p>&copy; 2026 HM BEAUTE. All rights reserved. Beauty that listens.</p>
+        </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
